@@ -13,17 +13,17 @@
   </author>
   <id>tag:meteoalarm.org,2021-02-19:IT</id>
   <title>MeteoAlarm - Alerting Europe for Extreme Weather</title>
-  <updated>2026-12-28T07:35:16.582065Z</updated>
+  <updated>2026-12-28T18:05:39.738352Z</updated>
   <entry>
     <cap:geocode>
       <valueName>EMMA_ID</valueName>
-      <value>IT005</value>
+      <value>IT006</value>
     </cap:geocode>
-    <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
-    <cap:areaDesc>Piemonte</cap:areaDesc>
+    <link title="Veneto" href="https://meteoalarm.org?geocode=EMMA_ID:IT006" hreflang="en"/>
+    <cap:areaDesc>Veneto</cap:areaDesc>
     <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-29T22:59:00+00:00</cap:expires>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
+    <cap:expires>2026-12-30T09:59:00+00:00</cap:expires>
     <cap:effective>2026-12-29T18:00:00+00:00</cap:effective>
     <cap:onset>2026-12-29T18:00:00+00:00</cap:onset>
     <cap:certainty>Likely</cap:certainty>
@@ -32,27 +32,27 @@
     <cap:scope>Public</cap:scope>
     <cap:message_type>Update</cap:message_type>
     <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.054</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/da00b5a7-2163-400b-b35a-cf21a8370ac0"/>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.033</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/a5a3a9b6-9ef4-43b2-9841-73acb0d551a3"/>
     <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
     <author>
       <name>meteoalarm.org</name>
       <uri>https://meteoalarm.org</uri>
     </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/da00b5a7-2163-400b-b35a-cf21a8370ac0?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Piemonte</title>
-    <updated>2026-12-27T08:54:59Z</updated>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/a5a3a9b6-9ef4-43b2-9841-73acb0d551a3?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Fog Warning issued for Italy - Veneto</title>
+    <updated>2026-12-28T08:29:03Z</updated>
   </entry>
   <entry>
     <cap:geocode>
       <valueName>EMMA_ID</valueName>
-      <value>IT005</value>
+      <value>IT008</value>
     </cap:geocode>
-    <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
-    <cap:areaDesc>Piemonte</cap:areaDesc>
+    <link title="Emilia e Romagna" href="https://meteoalarm.org?geocode=EMMA_ID:IT008" hreflang="en"/>
+    <cap:areaDesc>Emilia e Romagna</cap:areaDesc>
     <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
     <cap:expires>2026-12-29T09:59:00+00:00</cap:expires>
     <cap:effective>2026-12-28T18:00:00+00:00</cap:effective>
     <cap:onset>2026-12-28T18:00:00+00:00</cap:onset>
@@ -62,17 +62,257 @@
     <cap:scope>Public</cap:scope>
     <cap:message_type>Update</cap:message_type>
     <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.053</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/e8b4053d-d8b3-4b55-b823-10ca59aef224"/>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.034</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7b6b72c1-5f51-49f8-b384-90a8a89c7759"/>
     <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
     <author>
       <name>meteoalarm.org</name>
       <uri>https://meteoalarm.org</uri>
     </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/e8b4053d-d8b3-4b55-b823-10ca59aef224?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7b6b72c1-5f51-49f8-b384-90a8a89c7759?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Fog Warning issued for Italy - Emilia e Romagna</title>
+    <updated>2026-12-28T08:29:03Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT011</value>
+    </cap:geocode>
+    <link title="Marche" href="https://meteoalarm.org?geocode=EMMA_ID:IT011" hreflang="en"/>
+    <cap:areaDesc>Marche</cap:areaDesc>
+    <cap:event>Yellow Fog Warning</cap:event>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
+    <cap:expires>2026-12-30T09:59:00+00:00</cap:expires>
+    <cap:effective>2026-12-29T18:00:00+00:00</cap:effective>
+    <cap:onset>2026-12-29T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.037</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/0e60324a-45c1-465c-8420-20b818309f3d"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/0e60324a-45c1-465c-8420-20b818309f3d?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Fog Warning issued for Italy - Marche</title>
+    <updated>2026-12-28T08:29:03Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT003</value>
+    </cap:geocode>
+    <link title="Lombardia" href="https://meteoalarm.org?geocode=EMMA_ID:IT003" hreflang="en"/>
+    <cap:areaDesc>Lombardia</cap:areaDesc>
+    <cap:event>Yellow Fog Warning</cap:event>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
+    <cap:expires>2026-12-30T09:59:00+00:00</cap:expires>
+    <cap:effective>2026-12-29T18:00:00+00:00</cap:effective>
+    <cap:onset>2026-12-29T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.031</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/4ba0c4f4-fa4f-4fa0-83d4-b777c856ace0"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/4ba0c4f4-fa4f-4fa0-83d4-b777c856ace0?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Fog Warning issued for Italy - Lombardia</title>
+    <updated>2026-12-28T08:29:03Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT006</value>
+    </cap:geocode>
+    <link title="Veneto" href="https://meteoalarm.org?geocode=EMMA_ID:IT006" hreflang="en"/>
+    <cap:areaDesc>Veneto</cap:areaDesc>
+    <cap:event>Yellow Fog Warning</cap:event>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
+    <cap:expires>2026-12-29T09:59:00+00:00</cap:expires>
+    <cap:effective>2026-12-28T18:00:00+00:00</cap:effective>
+    <cap:onset>2026-12-28T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.032</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/d81700f9-aafa-4014-8112-9b84f2916faa"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/d81700f9-aafa-4014-8112-9b84f2916faa?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Fog Warning issued for Italy - Veneto</title>
+    <updated>2026-12-28T08:29:03Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT008</value>
+    </cap:geocode>
+    <link title="Emilia e Romagna" href="https://meteoalarm.org?geocode=EMMA_ID:IT008" hreflang="en"/>
+    <cap:areaDesc>Emilia e Romagna</cap:areaDesc>
+    <cap:event>Yellow Fog Warning</cap:event>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
+    <cap:expires>2026-12-30T09:59:00+00:00</cap:expires>
+    <cap:effective>2026-12-29T18:00:00+00:00</cap:effective>
+    <cap:onset>2026-12-29T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.035</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/4ba37330-cf76-4869-96a5-0e31475a034c"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/4ba37330-cf76-4869-96a5-0e31475a034c?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Fog Warning issued for Italy - Emilia e Romagna</title>
+    <updated>2026-12-28T08:29:03Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT011</value>
+    </cap:geocode>
+    <link title="Marche" href="https://meteoalarm.org?geocode=EMMA_ID:IT011" hreflang="en"/>
+    <cap:areaDesc>Marche</cap:areaDesc>
+    <cap:event>Yellow Fog Warning</cap:event>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
+    <cap:expires>2026-12-29T09:59:00+00:00</cap:expires>
+    <cap:effective>2026-12-29T06:00:00+00:00</cap:effective>
+    <cap:onset>2026-12-29T06:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.036</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/8697bd58-2528-4bc5-b1ac-a30614c83beb"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/8697bd58-2528-4bc5-b1ac-a30614c83beb?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Fog Warning issued for Italy - Marche</title>
+    <updated>2026-12-28T08:29:03Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT003</value>
+    </cap:geocode>
+    <link title="Lombardia" href="https://meteoalarm.org?geocode=EMMA_ID:IT003" hreflang="en"/>
+    <cap:areaDesc>Lombardia</cap:areaDesc>
+    <cap:event>Yellow Fog Warning</cap:event>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
+    <cap:expires>2026-12-29T09:59:00+00:00</cap:expires>
+    <cap:effective>2026-12-28T18:00:00+00:00</cap:effective>
+    <cap:onset>2026-12-28T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.030</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/b461047b-eb55-4428-8e98-deb0ceb2f185"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/b461047b-eb55-4428-8e98-deb0ceb2f185?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Fog Warning issued for Italy - Lombardia</title>
+    <updated>2026-12-28T08:29:03Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT005</value>
+    </cap:geocode>
+    <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
+    <cap:areaDesc>Piemonte</cap:areaDesc>
+    <cap:event>Yellow Fog Warning</cap:event>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
+    <cap:expires>2026-12-30T09:59:00+00:00</cap:expires>
+    <cap:effective>2026-12-29T18:00:00+00:00</cap:effective>
+    <cap:onset>2026-12-29T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.029</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/981d14b6-7d7d-46f1-9cf5-ba5a7da1c146"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/981d14b6-7d7d-46f1-9cf5-ba5a7da1c146?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
     <title>Yellow Fog Warning issued for Italy - Piemonte</title>
-    <updated>2026-12-27T08:54:59Z</updated>
+    <updated>2026-12-28T08:29:03Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT005</value>
+    </cap:geocode>
+    <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
+    <cap:areaDesc>Piemonte</cap:areaDesc>
+    <cap:event>Yellow Fog Warning</cap:event>
+    <cap:sent>2026-12-28T08:29:03+00:00</cap:sent>
+    <cap:expires>2026-12-29T09:59:00+00:00</cap:expires>
+    <cap:effective>2026-12-28T18:00:00+00:00</cap:effective>
+    <cap:onset>2026-12-28T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261228092902.028</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/738c58cc-d282-474a-8bda-e4ec30f8985b"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-28T08:29:03Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/738c58cc-d282-474a-8bda-e4ec30f8985b?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Fog Warning issued for Italy - Piemonte</title>
+    <updated>2026-12-28T08:29:03Z</updated>
   </entry>
   <entry>
     <cap:geocode>
@@ -137,126 +377,6 @@
   <entry>
     <cap:geocode>
       <valueName>EMMA_ID</valueName>
-      <value>IT003</value>
-    </cap:geocode>
-    <link title="Lombardia" href="https://meteoalarm.org?geocode=EMMA_ID:IT003" hreflang="en"/>
-    <cap:areaDesc>Lombardia</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-29T22:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-29T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-29T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.051</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7bf2dc01-6e65-45e3-8304-3867f57b3e97"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7bf2dc01-6e65-45e3-8304-3867f57b3e97?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Lombardia</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT003</value>
-    </cap:geocode>
-    <link title="Lombardia" href="https://meteoalarm.org?geocode=EMMA_ID:IT003" hreflang="en"/>
-    <cap:areaDesc>Lombardia</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-29T09:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-28T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-28T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.050</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/febf8a62-f7bb-459a-8dd4-74877ec98aa2"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/febf8a62-f7bb-459a-8dd4-74877ec98aa2?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Lombardia</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT005</value>
-    </cap:geocode>
-    <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
-    <cap:areaDesc>Piemonte</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-28T09:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-27T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-27T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.052</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/d3e1cda7-b567-435e-9d51-09304bd38dd6"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/d3e1cda7-b567-435e-9d51-09304bd38dd6?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Piemonte</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT008</value>
-    </cap:geocode>
-    <link title="Emilia e Romagna" href="https://meteoalarm.org?geocode=EMMA_ID:IT008" hreflang="en"/>
-    <cap:areaDesc>Emilia e Romagna</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-29T22:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-29T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-29T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.045</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/bb6340bf-c2e9-4aed-80e1-d35c27f4b4e4"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/bb6340bf-c2e9-4aed-80e1-d35c27f4b4e4?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Emilia e Romagna</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
       <value>IT005</value>
     </cap:geocode>
     <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
@@ -287,126 +407,6 @@
   <entry>
     <cap:geocode>
       <valueName>EMMA_ID</valueName>
-      <value>IT006</value>
-    </cap:geocode>
-    <link title="Veneto" href="https://meteoalarm.org?geocode=EMMA_ID:IT006" hreflang="en"/>
-    <cap:areaDesc>Veneto</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-29T22:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-29T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-29T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.048</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7acb8208-622e-4977-b2ed-7ea5dde5854f"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7acb8208-622e-4977-b2ed-7ea5dde5854f?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Veneto</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT003</value>
-    </cap:geocode>
-    <link title="Lombardia" href="https://meteoalarm.org?geocode=EMMA_ID:IT003" hreflang="en"/>
-    <cap:areaDesc>Lombardia</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-28T09:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-27T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-27T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.049</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/eb95e337-0b83-4fe0-b47b-5d84143f2e12"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/eb95e337-0b83-4fe0-b47b-5d84143f2e12?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Lombardia</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT006</value>
-    </cap:geocode>
-    <link title="Veneto" href="https://meteoalarm.org?geocode=EMMA_ID:IT006" hreflang="en"/>
-    <cap:areaDesc>Veneto</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-29T09:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-28T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-28T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.047</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7dbf65ec-6f37-4c56-9ceb-c9c1d1910011"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7dbf65ec-6f37-4c56-9ceb-c9c1d1910011?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Veneto</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT008</value>
-    </cap:geocode>
-    <link title="Emilia e Romagna" href="https://meteoalarm.org?geocode=EMMA_ID:IT008" hreflang="en"/>
-    <cap:areaDesc>Emilia e Romagna</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-29T09:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-28T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-28T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.044</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/1f49b3ad-8e8f-4932-9af8-d031b139dd92"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/1f49b3ad-8e8f-4932-9af8-d031b139dd92?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Emilia e Romagna</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
       <value>IT007</value>
     </cap:geocode>
     <link title="Liguria" href="https://meteoalarm.org?geocode=EMMA_ID:IT007" hreflang="en"/>
@@ -432,156 +432,6 @@
     <published>2026-12-27T08:54:59Z</published>
     <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/5122c016-3265-4ebd-809f-68f6ee61295b?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
     <title>Yellow Wind Warning issued for Italy - Liguria</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT008</value>
-    </cap:geocode>
-    <link title="Emilia e Romagna" href="https://meteoalarm.org?geocode=EMMA_ID:IT008" hreflang="en"/>
-    <cap:areaDesc>Emilia e Romagna</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-28T09:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-27T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-27T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.043</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/9f6f8a2d-baa6-46ec-b869-493e2f4cf658"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/9f6f8a2d-baa6-46ec-b869-493e2f4cf658?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Emilia e Romagna</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT006</value>
-    </cap:geocode>
-    <link title="Veneto" href="https://meteoalarm.org?geocode=EMMA_ID:IT006" hreflang="en"/>
-    <cap:areaDesc>Veneto</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-28T09:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-27T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-27T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.046</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7030d3d0-8ef8-474f-a5f5-05fd9ee6ab73"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/7030d3d0-8ef8-474f-a5f5-05fd9ee6ab73?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Veneto</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT011</value>
-    </cap:geocode>
-    <link title="Marche" href="https://meteoalarm.org?geocode=EMMA_ID:IT011" hreflang="en"/>
-    <cap:areaDesc>Marche</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-29T22:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-29T18:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-29T18:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.041</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/4ae3a10e-b6d6-4edd-b2f6-9f836b0f99a3"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/4ae3a10e-b6d6-4edd-b2f6-9f836b0f99a3?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Marche</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT019</value>
-    </cap:geocode>
-    <link title="Sardegna" href="https://meteoalarm.org?geocode=EMMA_ID:IT019" hreflang="en"/>
-    <cap:areaDesc>Sardegna</cap:areaDesc>
-    <cap:event>Yellow Wind Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-28T11:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-28T00:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-28T00:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.039</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/cb0ae96d-f7fd-42fd-a40e-0c962273e1b8"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/cb0ae96d-f7fd-42fd-a40e-0c962273e1b8?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Wind Warning issued for Italy - Sardegna</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT011</value>
-    </cap:geocode>
-    <link title="Marche" href="https://meteoalarm.org?geocode=EMMA_ID:IT011" hreflang="en"/>
-    <cap:areaDesc>Marche</cap:areaDesc>
-    <cap:event>Yellow Fog Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-29T09:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-29T00:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-29T00:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.040</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/bdac98e5-86bf-4742-9d1d-98c6a033570d"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/bdac98e5-86bf-4742-9d1d-98c6a033570d?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Fog Warning issued for Italy - Marche</title>
     <updated>2026-12-27T08:54:59Z</updated>
   </entry>
   <entry>
