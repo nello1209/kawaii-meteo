@@ -1,0 +1,33 @@
+# Ogni 30 minuti copia nel sito i bollettini MeteoAlarm di Italia e Svizzera
+# (il sito di MeteoAlarm non si lascia leggere direttamente dalle pagine web).
+# Nessun dato degli utenti: è GitHub che scarica il file, una volta per tutti.
+name: Aggiorna allerte MeteoAlarm
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: allerte
+  cancel-in-progress: false
+jobs:
+  allerte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica i bollettini
+        run: |
+          mkdir -p alerts
+          for p in italy switzerland; do
+            if curl -fsSL --max-time 60 -A "KawaiiMeteo-web (fan-made, github.io)" \
+                "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-$p" -o "alerts/$p.new"; then
+              # si salva solo se è davvero un feed (niente pagine di errore)
+              if grep -q "<feed" "alerts/$p.new"; then mv "alerts/$p.new" "alerts/$p.xml"; else rm -f "alerts/$p.new"; fi
+            fi
+          done
+      # salva i file solo se sono cambiati (firma automatica del bot di GitHub Actions)
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Allerte MeteoAlarm aggiornate
+          file_pattern: 'alerts/*.xml'
