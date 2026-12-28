@@ -31,7 +31,7 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}
 .city{display:flex;align-items:center;gap:6px;background:var(--card);border-radius:999px;padding:9px 14px;min-height:44px;font-weight:800;max-width:70%}
 .city span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:4px;margin:6px 0 2px}
-.temp{font-size:88px;font-weight:900;line-height:1;letter-spacing:-3px}
+.temp{font-size:clamp(60px,19vw,84px);font-weight:900;line-height:1;letter-spacing:-3px}
 .temp sup{font-size:38px;vertical-align:top;letter-spacing:0;position:relative;top:10px}
 .desc{font-size:20px;font-weight:800;margin-top:6px}
 .sub{color:var(--mute);font-size:15px;font-weight:700}
@@ -133,7 +133,7 @@ const JOKES={"mood": {"sun": ["Il gattino ha trovato l'unico raggio di sole dell
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k){try{return JSON.parse(localStorage.getItem('km_'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('km_'+k,JSON.stringify(v))}catch(e){}}};
-const DEFAULT={name:'Mondragone',lat:41.11,lon:13.89};
+const DEFAULT={name:'Mondragone',country:'Italia',lat:41.1140,lon:13.8916,auto:true};
 let place=store.get('place')||DEFAULT, mood='cloudy', night=false, lastJoke='';
 
 // stelle
@@ -160,16 +160,16 @@ function render(d,demo){
   const c=d.current, pose=(night=!c.is_day, mood=moodFrom(c.weather_code,c.temperature_2m,c.wind_speed_10m), night&&mood=='sun'?'cloudy':mood);
   $('demo').style.display=demo?'block':'none';
   $('cityName').textContent=place.name;
-  $('temp').innerHTML=Math.round(c.temperature_2m)+'<sup>°</sup>';
-  $('desc').textContent=CODES[c.weather_code]||'—';
-  $('minmax').textContent=`Max ${Math.round(d.daily.temperature_2m_max[0])}° · Min ${Math.round(d.daily.temperature_2m_min[0])}°`;
-  $('feels').textContent=`Percepita ${Math.round(c.apparent_temperature)}°`;
+  $('temp').innerHTML=deg1(c.temperature_2m)+'<sup>°</sup>';
+  $('desc').textContent=c.veiled?'Sole velato':(CODES[c.weather_code]||'—');
+  $('minmax').textContent=`Max ${deg1(d.daily.temperature_2m_max[0])}° · Min ${deg1(d.daily.temperature_2m_min[0])}°`;
+  $('feels').textContent=`Percepita ${deg1(c.apparent_temperature)}°`;
   $('cat').innerHTML=CATS[pose];
   newJoke();
   // prossime 24 ore dall'ora attuale
   const now=c.time.slice(0,13), h=d.hourly; let i=h.time.findIndex(t=>t.slice(0,13)>=now); if(i<0)i=0;
   $('hours').innerHTML=h.time.slice(i,i+24).map((t,k)=>{const j=i+k,p=h.precipitation_probability[j];
-    return `<div class="h"><small>${k?t.slice(11,13):'Ora'}</small><i>${icon(h.weather_code[j],h.is_day[j])}</i><b>${Math.round(h.temperature_2m[j])}°</b><small class="p">${p>=20?p+'%':'&nbsp;'}</small></div>`}).join('');
+    return `<div class="h"><small>${k?t.slice(11,13):'Ora'}</small><i>${icon(k?h.weather_code[j]:c.weather_code,k?h.is_day[j]:c.is_day)}</i><b>${Math.round(k?h.temperature_2m[j]:c.temperature_2m)}°</b><small class="p">${p>=20?p+'%':'&nbsp;'}</small></div>`}).join('');
   const D=d.daily, lo=Math.min(...D.temperature_2m_min), hi=Math.max(...D.temperature_2m_max), span=Math.max(1,hi-lo);
   $('days').innerHTML=D.time.map((t,k)=>{const dt=new Date(t+'T12:00'),a=D.temperature_2m_min[k],b=D.temperature_2m_max[k],p=D.precipitation_probability_max[k];
     return `<div class="day"><div><div class="n">${k==0?'Oggi':k==1?'Domani':DAYS[dt.getDay()]+' '+dt.getDate()}</div>${p>=20?`<div class="pp">💧 ${p}%</div>`:''}</div><div class="e">${icon(D.weather_code[k])}</div><div class="bar"><span style="left:${(a-lo)/span*100}%;right:${100-(b-lo)/span*100}%"></span></div><div class="mm"><s>${Math.round(a)}°</s>${Math.round(b)}°</div></div>`}).join('');
@@ -178,10 +178,116 @@ function render(d,demo){
   $('app').classList.remove('load');
 }
 
+// ===== Stesso metodo dell'app Android (OpenMeteoApi + LocalNowModel + EnsembleTemp + OpenMeteoParser) =====
+const API='https://api.open-meteo.com/v1/forecast';
+const deg1=v=>{let r=Math.round(v*10)/10;if(Object.is(r,-0))r=0;return r.toFixed(1).replace('.',',')};
+const fx=v=>Number(v).toFixed(4);
+
+// modelli locali in ordine, per paese (LocalNowModel.modelsFor)
+const LOCAL={IT:'italia_meteo_arpae_icon_2i',CH:'meteoswiss_icon_ch2',D2:'icon_d2',FR:'meteofrance_arome_france',UK:'ukmo_uk_deterministic_2km',NORD:'metno_nordic',EU:'dmi_harmonie_arome_europe',ICONEU:'icon_eu'};
+const SETS={
+  CH:['svizzera','switzerland','schweiz','suisse','svizra','liechtenstein'],
+  IT:['italia','italy','italien','italie','san marino','città del vaticano','vaticano','vatican city','malta'],
+  D2:['germania','germany','deutschland','allemagne','austria','österreich','osterreich','autriche','paesi bassi','olanda','netherlands','nederland','pays-bas','belgio','belgium','belgië','belgique','lussemburgo','luxembourg','cechia','repubblica ceca','czechia','czech republic','česko'],
+  FR:['francia','france','frankreich','monaco','principato di monaco'],
+  IB:['spagna','spain','españa','espana','spanien','espagne','portogallo','portugal','andorra','gibilterra','gibraltar'],
+  UK:['regno unito','united kingdom','uk','gran bretagna','great britain','inghilterra','england','scozia','scotland','galles','wales','irlanda del nord','northern ireland','irlanda','ireland','éire'],
+  NORD:['norvegia','norway','norge','svezia','sweden','sverige','finlandia','finland','suomi','danimarca','denmark','danmark','estonia','eesti','lettonia','latvia','latvija','lituania','lithuania','lietuva'],
+  SE:['grecia','greece','ελλάδα','bulgaria','българия','romania','românia','albania','shqipëri','shqiperia','macedonia del nord','north macedonia','cipro','cyprus','turchia','turkey','türkiye','ucraina','ukraine','moldavia','moldova','kosovo','bielorussia','belarus']};
+function localModels(pl){
+  const c=pl.country&&pl.country.trim().toLowerCase(),lat=pl.lat,lon=pl.lon,eu=lat>=34&&lat<=72&&lon>=-25&&lon<=45,L=LOCAL,in_=k=>SETS[k].includes(c);
+  if(c){
+    if(in_('CH'))return[L.CH,L.D2,L.ICONEU];if(in_('IT'))return[L.IT,L.ICONEU];if(in_('D2'))return[L.D2,L.EU,L.ICONEU];
+    if(in_('FR')||in_('IB'))return[L.FR,L.EU,L.ICONEU];if(in_('UK'))return[L.UK,L.EU,L.ICONEU];if(in_('NORD'))return[L.NORD,L.EU,L.ICONEU];
+    if(in_('SE'))return[L.ICONEU];return eu?[L.EU,L.ICONEU]:[];
+  }
+  if(lat>=45.82&&lat<=47.81&&lon>=5.96&&lon<=10.49)return[L.CH,L.D2,L.ICONEU];
+  if(lat>=35&&lat<=47.8&&lon>=5.5&&lon<=19.5)return[L.IT,L.ICONEU];
+  if(lat>=47.2&&lat<=55.1&&lon>=5.8&&lon<=17.2)return[L.D2,L.EU,L.ICONEU];
+  return eu?[L.EU,L.FR,L.ICONEU]:[];
+}
+// modelli della media (ModelCompare.modelsFor)
+const COMPARE=['ecmwf_ifs',LOCAL.IT,'icon_seamless','meteofrance_seamless','ukmo_seamless','gfs_seamless'];
+function ensembleModels(pl){const loc=localModels(pl)[0];if(!loc||COMPARE.includes(loc))return COMPARE;return[COMPARE[0],loc,...COMPARE.slice(1)]}
+
+const getJSON=async u=>{const r=await fetch(u);const j=await r.json();if(!r.ok||j.error)throw new Error(j.reason||r.status);return j};
+const num=v=>v==null||Number.isNaN(+v)?null:+v;
+
+function minMaxFrom(main,byHour){
+  const D=main.daily,g={};for(const[t,v]of Object.entries(byHour))(g[t.slice(0,10)]??=[]).push(v);
+  D.time.forEach((day,i)=>{const v=g[day];if(v&&v.length>=24){D.temperature_2m_max[i]=Math.max(...v);D.temperature_2m_min[i]=Math.min(...v)}});
+}
+function mergeLocal(main,loc,model){
+  const lc=loc.current,mc=main.current;
+  if(lc&&mc){
+    if(lc.weather_code!=null)mc.weather_code=lc.weather_code;
+    const ps=[num(lc.precipitation),num(mc.precipitation)].filter(v=>v!=null);if(ps.length)mc.precipitation=Math.max(...ps);
+    for(const k of['temperature_2m','apparent_temperature','relative_humidity_2m','cloud_cover_low','direct_radiation'])if(num(lc[k])!=null)mc[k]=lc[k];
+    mc.now_model=model;
+  }
+  const lt={},lh=loc.hourly;if(lh)lh.time.forEach((t,i)=>{if(num(lh.temperature_2m[i])!=null)lt[t]=lh.temperature_2m[i]});
+  if(Object.keys(lt).length){const mh=main.hourly;mh.time.forEach((t,i)=>{if(t in lt)mh.temperature_2m[i]=lt[t]});minMaxFrom(main,lt)}
+}
+const mean=(vals,min=3)=>vals.length<min?null:Math.round(vals.reduce((a,b)=>a+b,0)/vals.length*10)/10;
+function hourlyMeans(eh,ids,key){const out={};if(!eh)return out;const cols=ids.map(id=>eh[key+'_'+id]).filter(Boolean);
+  eh.time.forEach((t,i)=>{const m=mean(cols.map(c=>num(c[i])).filter(v=>v!=null));if(m!=null)out[t]=m});return out}
+function interp(time,means){const h0=time.slice(0,13)+':00',a=means[h0];if(a==null)return null;
+  const d=new Date(h0);d.setHours(d.getHours()+1);const p=n=>String(n).padStart(2,'0');
+  const h1=`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}T${p(d.getHours())}:00`,b=means[h1];if(b==null)return a;
+  return Math.round((a+(b-a)*(+time.slice(14,16)/60))*10)/10}
+function mergeEnsemble(main,ens,ids){
+  const eh=ens.hourly,means=hourlyMeans(eh,ids,'temperature_2m'),feels=hourlyMeans(eh,ids,'apparent_temperature'),hum=hourlyMeans(eh,ids,'relative_humidity_2m');
+  if(Object.keys(means).length){const mh=main.hourly;mh.time.forEach((t,i)=>{if(t in means)mh.temperature_2m[i]=means[t]});minMaxFrom(main,means)}
+  const mc=main.current,ec=ens.current;if(!mc)return;
+  const pick=k=>ec?ids.map(id=>num(ec[k+'_'+id])).filter(v=>v!=null):[];
+  const now=mean(pick('temperature_2m'))??interp(mc.time,means);if(now==null)return;
+  mc.temperature_2m=now;
+  const f=mean(pick('apparent_temperature'))??interp(mc.time,feels);if(f!=null)mc.apparent_temperature=f;
+  const h=mean(pick('relative_humidity_2m'))??interp(mc.time,hum);if(h!=null)mc.relative_humidity_2m=Math.round(h);
+}
+// correzioni del codice meteo (WeatherCodes)
+function withPrecip(code,mm,t){if(mm==null||mm<=0)return code;const k=kind(code);if(k=='rain'||k=='snow'||k=='storm')return code;
+  return t<=0.5?71:mm<0.1?51:mm<0.5?61:63}
+function coherent(code,mm,t,daily){if(mm==null)return code;if(mm<=0)return kind(code)=='rain'&&code<95?3:code;if(code>3)return code;
+  const heavy=mm>=(daily?5:1),cold=t!=null&&t<=1;return cold?(heavy?73:71):code<=2?(heavy?81:80):(heavy?63:61)}
+const veiled=(code,day,low,dir)=>!!day&&code==3&&low!=null&&low<30&&dir!=null&&dir>=120;
+
+async function fetchLikeApp(pl){
+  const base=`${API}?latitude=${fx(pl.lat)}&longitude=${fx(pl.lon)}`;
+  const q=`&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,relative_humidity_2m,is_day,precipitation,cloud_cover_low,direct_radiation`+
+    `&hourly=temperature_2m,weather_code,precipitation_probability,is_day,precipitation,wind_speed_10m,cloud_cover_low,direct_radiation`+
+    `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum&timezone=auto&forecast_days=14&wind_speed_unit=kmh`;
+  let main;try{main=await getJSON(base+q+'&models=ecmwf_ifs')}catch(e){main=await getJSON(base+q)}
+  // 1) modello locale (ICON-2i in Italia, MeteoSwiss in Svizzera…)
+  for(const m of localModels(pl)){
+    try{const loc=await getJSON(`${base}&current=weather_code,precipitation,temperature_2m,apparent_temperature,relative_humidity_2m,cloud_cover_low,direct_radiation&hourly=temperature_2m&models=${m}&timezone=auto&forecast_days=3`);
+      if(loc.current&&num(loc.current.temperature_2m)!=null){mergeLocal(main,loc,m);break}}catch(e){}
+  }
+  // 2) media dei modelli per temperatura, percepita e umidità
+  try{const ids=ensembleModels(pl);
+    const ens=await getJSON(`${base}&current=temperature_2m,apparent_temperature,relative_humidity_2m&hourly=temperature_2m,apparent_temperature,relative_humidity_2m&models=${ids.join(',')}&timezone=auto&forecast_days=3`);
+    mergeEnsemble(main,ens,ids)}catch(e){}
+  // 3) codici coerenti con la pioggia, "Sole velato"
+  const c=main.current;
+  c.weather_code=withPrecip(c.weather_code,num(c.precipitation),c.temperature_2m);
+  c.veiled=veiled(c.weather_code,c.is_day,num(c.cloud_cover_low),num(c.direct_radiation));if(c.veiled)c.weather_code=2;
+  const h=main.hourly;h.weather_code=h.weather_code.map((code,i)=>{const k=coherent(code,num(h.precipitation[i]),h.temperature_2m[i],false);
+    return veiled(k,h.is_day[i],num(h.cloud_cover_low[i]),num(h.direct_radiation[i]))?2:k});
+  const D=main.daily;D.weather_code=D.weather_code.map((code,i)=>coherent(code,num(D.precipitation_sum[i]),D.temperature_2m_max[i]-1,true));
+  for(const k of Object.keys(D))D[k]=D[k].slice(0,7);
+  return main;
+}
+
+async function resolveDefault(){
+  // primo avvio: le stesse coordinate di Mondragone che usa la ricerca dell'app
+  if(!place.auto)return;
+  try{const j=await getJSON('https://geocoding-api.open-meteo.com/v1/search?name=Mondragone&count=5&language=it');
+    const x=(j.results||[]).find(r=>r.country_code=='IT');if(x)place={name:x.name,country:x.country,lat:+x.latitude.toFixed(4),lon:+x.longitude.toFixed(4)}}catch(e){}
+}
+
 async function load(){
   $('app').classList.add('load');
-  const u=`https://api.open-meteo.com/v1/forecast?latitude=${place.lat}&longitude=${place.lon}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,relative_humidity_2m,is_day&hourly=temperature_2m,weather_code,precipitation_probability,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=7`;
-  try{const r=await fetch(u);if(!r.ok)throw 0;const d=await r.json();store.set('last',{place,d});render(d,false)}
+  try{await resolveDefault();const d=await fetchLikeApp(place);store.set('last',{place,d});render(d,false)}
   catch(e){const last=store.get('last');if(last&&last.place.name==place.name)render(last.d,false);else render(sample(),true)}
 }
 
@@ -209,14 +315,14 @@ $('searchForm').onsubmit=async e=>{e.preventDefault();const q=$('q').value.trim(
   try{const r=await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=6&language=it`);const j=await r.json();
     const list=j.results||[];
     $('res').innerHTML=list.length?list.map((x,k)=>`<button data-k="${k}">${esc(x.name)}<br><small>${esc([x.admin1,x.country].filter(Boolean).join(', '))}</small></button>`).join(''):'<p class="sub">Nessuna città trovata.</p>';
-    $('res').querySelectorAll('button').forEach(b=>b.onclick=()=>{const x=list[b.dataset.k];choose({name:x.name,lat:+x.latitude.toFixed(2),lon:+x.longitude.toFixed(2)})});
+    $('res').querySelectorAll('button').forEach(b=>b.onclick=()=>{const x=list[b.dataset.k];choose({name:x.name,country:x.country||null,lat:+x.latitude.toFixed(4),lon:+x.longitude.toFixed(4)})});
   }catch(err){$('res').innerHTML='<p class="sub">Ricerca non disponibile qui: funziona nella versione online.</p>'}
 };
 $('gps').onclick=()=>{
   if(!navigator.geolocation){$('res').innerHTML='<p class="sub">Posizione non disponibile.</p>';return}
   $('res').innerHTML='<p class="sub">Cerco la posizione…</p>';
   // arrotondata a 2 decimali (~1 km) prima di qualsiasi richiesta
-  navigator.geolocation.getCurrentPosition(p=>choose({name:'La mia posizione',lat:+p.coords.latitude.toFixed(2),lon:+p.coords.longitude.toFixed(2)}),
+  navigator.geolocation.getCurrentPosition(p=>choose({name:'La mia posizione',country:null,lat:+p.coords.latitude.toFixed(2),lon:+p.coords.longitude.toFixed(2)}),
     ()=>{$('res').innerHTML='<p class="sub">Posizione non disponibile o negata.</p>'},{maximumAge:6e5,timeout:1e4});
 };
 
