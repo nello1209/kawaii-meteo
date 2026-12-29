@@ -13,7 +13,7 @@
   </author>
   <id>tag:meteoalarm.org,2021-02-19:IT</id>
   <title>MeteoAlarm - Alerting Europe for Extreme Weather</title>
-  <updated>2026-12-28T18:05:39.738352Z</updated>
+  <updated>2026-12-29T01:35:29.130123Z</updated>
   <entry>
     <cap:geocode>
       <valueName>EMMA_ID</valueName>
@@ -317,96 +317,6 @@
   <entry>
     <cap:geocode>
       <valueName>EMMA_ID</valueName>
-      <value>IT003</value>
-    </cap:geocode>
-    <link title="Lombardia" href="https://meteoalarm.org?geocode=EMMA_ID:IT003" hreflang="en"/>
-    <cap:areaDesc>Lombardia</cap:areaDesc>
-    <cap:event>Yellow Wind Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-27T17:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-27T08:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-27T08:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.055</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/2da2360d-e086-427e-8c28-956fa10db946"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/2da2360d-e086-427e-8c28-956fa10db946?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Wind Warning issued for Italy - Lombardia</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT004</value>
-    </cap:geocode>
-    <link title="Valle d'Aosta" href="https://meteoalarm.org?geocode=EMMA_ID:IT004" hreflang="en"/>
-    <cap:areaDesc>Valle d'Aosta</cap:areaDesc>
-    <cap:event>Yellow Wind Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-27T17:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-27T08:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-27T08:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.057</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/8bcc8667-5080-4d5b-86c3-49da8461e53b"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/8bcc8667-5080-4d5b-86c3-49da8461e53b?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Wind Warning issued for Italy - Valle d'Aosta</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT005</value>
-    </cap:geocode>
-    <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
-    <cap:areaDesc>Piemonte</cap:areaDesc>
-    <cap:event>Yellow Wind Warning</cap:event>
-    <cap:sent>2026-12-27T08:54:59+00:00</cap:sent>
-    <cap:expires>2026-12-27T17:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-27T08:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-27T08:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261227095459.056</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/99bb5dfd-08f0-40b9-9dc6-0a1affe6506a"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-27T08:54:59Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/99bb5dfd-08f0-40b9-9dc6-0a1affe6506a?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Wind Warning issued for Italy - Piemonte</title>
-    <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
       <value>IT007</value>
     </cap:geocode>
     <link title="Liguria" href="https://meteoalarm.org?geocode=EMMA_ID:IT007" hreflang="en"/>
@@ -463,35 +373,5 @@
     <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/afb44ca8-b251-4aa6-8864-394cc809c4c3?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
     <title>Orange Wind Warning issued for Italy - Sardegna</title>
     <updated>2026-12-27T08:54:59Z</updated>
-  </entry>
-  <entry>
-    <cap:geocode>
-      <valueName>EMMA_ID</valueName>
-      <value>IT001</value>
-    </cap:geocode>
-    <link title="Calabria" href="https://meteoalarm.org?geocode=EMMA_ID:IT001" hreflang="en"/>
-    <cap:areaDesc>Calabria</cap:areaDesc>
-    <cap:event>Yellow Wind Warning</cap:event>
-    <cap:sent>2026-12-26T09:10:02+00:00</cap:sent>
-    <cap:expires>2026-12-27T05:59:00+00:00</cap:expires>
-    <cap:effective>2026-12-26T09:00:00+00:00</cap:effective>
-    <cap:onset>2026-12-26T09:00:00+00:00</cap:onset>
-    <cap:certainty>Likely</cap:certainty>
-    <cap:severity>Moderate</cap:severity>
-    <cap:urgency>Future</cap:urgency>
-    <cap:scope>Public</cap:scope>
-    <cap:message_type>Update</cap:message_type>
-    <cap:status>Actual</cap:status>
-    <cap:identifier>2.49.0.0.380.3.IT.261226101001.053</cap:identifier>
-    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/d0de1f2f-6f60-4a9b-99f7-d2edeb107d35"/>
-    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
-    <author>
-      <name>meteoalarm.org</name>
-      <uri>https://meteoalarm.org</uri>
-    </author>
-    <published>2026-12-26T09:10:02Z</published>
-    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/d0de1f2f-6f60-4a9b-99f7-d2edeb107d35?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
-    <title>Yellow Wind Warning issued for Italy - Calabria</title>
-    <updated>2026-12-26T09:10:02Z</updated>
   </entry>
 </feed>
