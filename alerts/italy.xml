@@ -3,7 +3,7 @@
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link type="application/atom+xml" rel="self" href="https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-italy"/>
   <link type="text/html" rel="alternate" href="https://meteoalarm.org"/>
-  <rights>Copyright © 2026 MeteoAlarm.Org. Licensed under terms equivalent to CC BY 4.0, with additional requirements for redistributing outlined in our Terms and Conditions.</rights>
+  <rights>Copyright © 2027 MeteoAlarm.Org. Licensed under terms equivalent to CC BY 4.0, with additional requirements for redistributing outlined in our Terms and Conditions.</rights>
   <generator>MeteoAlarm Producer Server</generator>
   <logo>https://feeds.meteoalarm.org/images/logo.svg</logo>
   <author>
@@ -13,7 +13,67 @@
   </author>
   <id>tag:meteoalarm.org,2021-02-19:IT</id>
   <title>MeteoAlarm - Alerting Europe for Extreme Weather</title>
-  <updated>2026-12-31T21:05:15.313082Z</updated>
+  <updated>2027-01-01T01:36:04.482916Z</updated>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT019</value>
+    </cap:geocode>
+    <link title="Sardegna" href="https://meteoalarm.org?geocode=EMMA_ID:IT019" hreflang="en"/>
+    <cap:areaDesc>Sardegna</cap:areaDesc>
+    <cap:event>Yellow Rain Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T12:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T12:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Alert</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.101</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/012ee718-b103-4100-a0fb-9d3cba559db9"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/012ee718-b103-4100-a0fb-9d3cba559db9?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Rain Warning issued for Italy - Sardegna</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT018</value>
+    </cap:geocode>
+    <link title="Sicilia" href="https://meteoalarm.org?geocode=EMMA_ID:IT018" hreflang="en"/>
+    <cap:areaDesc>Sicilia</cap:areaDesc>
+    <cap:event>Yellow Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T18:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.098</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/5d9b5a68-8baf-4a3e-9752-ea7d41541252"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/5d9b5a68-8baf-4a3e-9752-ea7d41541252?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Wind Warning issued for Italy - Sicilia</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
   <entry>
     <cap:geocode>
       <valueName>EMMA_ID</valueName>
@@ -111,6 +171,36 @@
     </cap:geocode>
     <link title="Puglia" href="https://meteoalarm.org?geocode=EMMA_ID:IT015" hreflang="en"/>
     <cap:areaDesc>Puglia</cap:areaDesc>
+    <cap:event>Orange Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.094</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/2bcfc63f-1482-44cc-8795-d07b7daad956"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/2bcfc63f-1482-44cc-8795-d07b7daad956?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Wind Warning issued for Italy - Puglia</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT015</value>
+    </cap:geocode>
+    <link title="Puglia" href="https://meteoalarm.org?geocode=EMMA_ID:IT015" hreflang="en"/>
+    <cap:areaDesc>Puglia</cap:areaDesc>
     <cap:event>Yellow Wind Warning</cap:event>
     <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
     <cap:expires>2026-12-31T23:59:00+00:00</cap:expires>
@@ -143,6 +233,186 @@
     <cap:areaDesc>Molise</cap:areaDesc>
     <cap:event>Yellow Wind Warning</cap:event>
     <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.091</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/9580cf80-4835-405f-b4c3-cc1bbe33c37c"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/9580cf80-4835-405f-b4c3-cc1bbe33c37c?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Wind Warning issued for Italy - Molise</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT016</value>
+    </cap:geocode>
+    <link title="Campania" href="https://meteoalarm.org?geocode=EMMA_ID:IT016" hreflang="en"/>
+    <cap:areaDesc>Campania</cap:areaDesc>
+    <cap:event>Orange Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T06:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T06:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.093</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/adad6a9e-8edc-40ef-b2dc-6d59d1e1145c"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/adad6a9e-8edc-40ef-b2dc-6d59d1e1145c?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Wind Warning issued for Italy - Campania</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT015</value>
+    </cap:geocode>
+    <link title="Puglia" href="https://meteoalarm.org?geocode=EMMA_ID:IT015" hreflang="en"/>
+    <cap:areaDesc>Puglia</cap:areaDesc>
+    <cap:event>Yellow Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.095</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/3d5876ff-dcdb-4593-ba8d-4c295a73c640"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/3d5876ff-dcdb-4593-ba8d-4c295a73c640?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Wind Warning issued for Italy - Puglia</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT013</value>
+    </cap:geocode>
+    <link title="Abruzzo" href="https://meteoalarm.org?geocode=EMMA_ID:IT013" hreflang="en"/>
+    <cap:areaDesc>Abruzzo</cap:areaDesc>
+    <cap:event>Yellow Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.088</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/b15519f4-654a-4aca-9ce0-58a5db8b60c3"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/b15519f4-654a-4aca-9ce0-58a5db8b60c3?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Wind Warning issued for Italy - Abruzzo</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT016</value>
+    </cap:geocode>
+    <link title="Campania" href="https://meteoalarm.org?geocode=EMMA_ID:IT016" hreflang="en"/>
+    <cap:areaDesc>Campania</cap:areaDesc>
+    <cap:event>Orange Rain Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T18:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Alert</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.092</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/0cf4c09c-ded5-4d40-a91b-4b890b664d4b"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/0cf4c09c-ded5-4d40-a91b-4b890b664d4b?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Rain Warning issued for Italy - Campania</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT014</value>
+    </cap:geocode>
+    <link title="Molise" href="https://meteoalarm.org?geocode=EMMA_ID:IT014" hreflang="en"/>
+    <cap:areaDesc>Molise</cap:areaDesc>
+    <cap:event>Orange Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.090</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/a0673799-4041-44de-9a7d-1aea493a9b26"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/a0673799-4041-44de-9a7d-1aea493a9b26?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Wind Warning issued for Italy - Molise</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT014</value>
+    </cap:geocode>
+    <link title="Molise" href="https://meteoalarm.org?geocode=EMMA_ID:IT014" hreflang="en"/>
+    <cap:areaDesc>Molise</cap:areaDesc>
+    <cap:event>Yellow Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
     <cap:expires>2027-01-01T23:59:00+00:00</cap:expires>
     <cap:effective>2027-01-01T15:00:00+00:00</cap:effective>
     <cap:onset>2027-01-01T15:00:00+00:00</cap:onset>
@@ -162,6 +432,36 @@
     <published>2026-12-31T10:59:54Z</published>
     <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/b3deca1d-24a6-40e2-9c23-db5ff5e8a0dc?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
     <title>Yellow Wind Warning issued for Italy - Molise</title>
+    <updated>2026-12-31T10:59:54Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT013</value>
+    </cap:geocode>
+    <link title="Abruzzo" href="https://meteoalarm.org?geocode=EMMA_ID:IT013" hreflang="en"/>
+    <cap:areaDesc>Abruzzo</cap:areaDesc>
+    <cap:event>Orange Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:54+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.087</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/d7337a34-1c35-4862-8fb3-30f2d2be0e68"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:54Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/d7337a34-1c35-4862-8fb3-30f2d2be0e68?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Wind Warning issued for Italy - Abruzzo</title>
     <updated>2026-12-31T10:59:54Z</updated>
   </entry>
   <entry>
@@ -231,6 +531,36 @@
     </cap:geocode>
     <link title="Umbria" href="https://meteoalarm.org?geocode=EMMA_ID:IT010" hreflang="en"/>
     <cap:areaDesc>Umbria</cap:areaDesc>
+    <cap:event>Yellow Rain Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T12:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T12:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Alert</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.083</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/e1685072-c586-46d4-9f49-d7504db591ce"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/e1685072-c586-46d4-9f49-d7504db591ce?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Rain Warning issued for Italy - Umbria</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT010</value>
+    </cap:geocode>
+    <link title="Umbria" href="https://meteoalarm.org?geocode=EMMA_ID:IT010" hreflang="en"/>
+    <cap:areaDesc>Umbria</cap:areaDesc>
     <cap:event>Yellow Wind Warning</cap:event>
     <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
     <cap:expires>2027-01-01T23:59:00+00:00</cap:expires>
@@ -252,6 +582,156 @@
     <published>2026-12-31T10:59:53Z</published>
     <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/ec64e143-610c-4889-8c5c-8f94432f0184?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
     <title>Yellow Wind Warning issued for Italy - Umbria</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT012</value>
+    </cap:geocode>
+    <link title="Lazio" href="https://meteoalarm.org?geocode=EMMA_ID:IT012" hreflang="en"/>
+    <cap:areaDesc>Lazio</cap:areaDesc>
+    <cap:event>Yellow Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.085</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/f787a076-ed55-4f1b-846e-85fde7b0e7e5"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/f787a076-ed55-4f1b-846e-85fde7b0e7e5?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Wind Warning issued for Italy - Lazio</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT011</value>
+    </cap:geocode>
+    <link title="Marche" href="https://meteoalarm.org?geocode=EMMA_ID:IT011" hreflang="en"/>
+    <cap:areaDesc>Marche</cap:areaDesc>
+    <cap:event>Yellow Rain Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T12:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T12:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Alert</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.078</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/54124baf-3f5b-447b-9fe1-6788cec10ec1"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/54124baf-3f5b-447b-9fe1-6788cec10ec1?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Rain Warning issued for Italy - Marche</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT010</value>
+    </cap:geocode>
+    <link title="Umbria" href="https://meteoalarm.org?geocode=EMMA_ID:IT010" hreflang="en"/>
+    <cap:areaDesc>Umbria</cap:areaDesc>
+    <cap:event>Orange Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.082</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/6dc8631f-455d-4107-80c7-2e4cfd952390"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/6dc8631f-455d-4107-80c7-2e4cfd952390?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Wind Warning issued for Italy - Umbria</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT011</value>
+    </cap:geocode>
+    <link title="Marche" href="https://meteoalarm.org?geocode=EMMA_ID:IT011" hreflang="en"/>
+    <cap:areaDesc>Marche</cap:areaDesc>
+    <cap:event>Yellow Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.080</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/b018ebbe-78eb-4bf2-8c42-aedb2934b3cb"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/b018ebbe-78eb-4bf2-8c42-aedb2934b3cb?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Wind Warning issued for Italy - Marche</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT011</value>
+    </cap:geocode>
+    <link title="Marche" href="https://meteoalarm.org?geocode=EMMA_ID:IT011" hreflang="en"/>
+    <cap:areaDesc>Marche</cap:areaDesc>
+    <cap:event>Orange Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-01T23:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-01T23:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.079</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/9d2fbcdc-fff3-423b-8a0a-85c85ea6d556"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/9d2fbcdc-fff3-423b-8a0a-85c85ea6d556?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Wind Warning issued for Italy - Marche</title>
     <updated>2026-12-31T10:59:53Z</updated>
   </entry>
   <entry>
@@ -342,6 +822,66 @@
     <published>2026-12-31T10:59:53Z</published>
     <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/6ff2689d-dd68-4c60-a28d-d22685844f3f?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
     <title>Orange Wind Warning issued for Italy - Emilia e Romagna</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT008</value>
+    </cap:geocode>
+    <link title="Emilia e Romagna" href="https://meteoalarm.org?geocode=EMMA_ID:IT008" hreflang="en"/>
+    <cap:areaDesc>Emilia e Romagna</cap:areaDesc>
+    <cap:event>Orange Rain Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.073</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/4ed1c638-e161-483a-9035-88bfae52ef70"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/4ed1c638-e161-483a-9035-88bfae52ef70?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Rain Warning issued for Italy - Emilia e Romagna</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT009</value>
+    </cap:geocode>
+    <link title="Toscana" href="https://meteoalarm.org?geocode=EMMA_ID:IT009" hreflang="en"/>
+    <cap:areaDesc>Toscana</cap:areaDesc>
+    <cap:event>Orange Rain Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.071</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/aece56b2-3c0f-4930-8056-0c9fa571c124"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/aece56b2-3c0f-4930-8056-0c9fa571c124?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Rain Warning issued for Italy - Toscana</title>
     <updated>2026-12-31T10:59:53Z</updated>
   </entry>
   <entry>
@@ -677,6 +1217,36 @@
   <entry>
     <cap:geocode>
       <valueName>EMMA_ID</valueName>
+      <value>IT020</value>
+    </cap:geocode>
+    <link title="Friuli Venezia Giulia" href="https://meteoalarm.org?geocode=EMMA_ID:IT020" hreflang="en"/>
+    <cap:areaDesc>Friuli Venezia Giulia</cap:areaDesc>
+    <cap:event>Yellow Rain Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T22:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T18:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T18:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.058</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/babd1f46-95eb-4c40-ac24-7ad61eee3d12"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/babd1f46-95eb-4c40-ac24-7ad61eee3d12?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Rain Warning issued for Italy - Friuli Venezia Giulia</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
       <value>IT012</value>
     </cap:geocode>
     <link title="Lazio" href="https://meteoalarm.org?geocode=EMMA_ID:IT012" hreflang="en"/>
@@ -831,6 +1401,36 @@
     </cap:geocode>
     <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
     <cap:areaDesc>Piemonte</cap:areaDesc>
+    <cap:event>Orange Wind Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T12:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T01:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T01:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Severe</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.053</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/61bcea8d-10e7-472d-9b70-2e92017033a6"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/61bcea8d-10e7-472d-9b70-2e92017033a6?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Orange Wind Warning issued for Italy - Piemonte</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT005</value>
+    </cap:geocode>
+    <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
+    <cap:areaDesc>Piemonte</cap:areaDesc>
     <cap:event>Orange Snow-ice Warning</cap:event>
     <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
     <cap:expires>2027-01-02T05:59:00+00:00</cap:expires>
@@ -891,6 +1491,36 @@
     </cap:geocode>
     <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
     <cap:areaDesc>Piemonte</cap:areaDesc>
+    <cap:event>Yellow Snow-ice Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T17:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T00:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T00:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.055</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/955843e5-dda0-4aad-9a7a-65c51800c00e"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/955843e5-dda0-4aad-9a7a-65c51800c00e?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Snow-ice Warning issued for Italy - Piemonte</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT005</value>
+    </cap:geocode>
+    <link title="Piemonte" href="https://meteoalarm.org?geocode=EMMA_ID:IT005" hreflang="en"/>
+    <cap:areaDesc>Piemonte</cap:areaDesc>
     <cap:event>Orange Wind Warning</cap:event>
     <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
     <cap:expires>2027-01-01T23:59:00+00:00</cap:expires>
@@ -942,6 +1572,36 @@
     <published>2026-12-31T10:59:53Z</published>
     <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/11cc3c43-cded-444e-b287-88b54dac5cff?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
     <title>Orange Snow-ice Warning issued for Italy - Valle d'Aosta</title>
+    <updated>2026-12-31T10:59:53Z</updated>
+  </entry>
+  <entry>
+    <cap:geocode>
+      <valueName>EMMA_ID</valueName>
+      <value>IT004</value>
+    </cap:geocode>
+    <link title="Valle d'Aosta" href="https://meteoalarm.org?geocode=EMMA_ID:IT004" hreflang="en"/>
+    <cap:areaDesc>Valle d'Aosta</cap:areaDesc>
+    <cap:event>Yellow Snow-ice Warning</cap:event>
+    <cap:sent>2026-12-31T10:59:53+00:00</cap:sent>
+    <cap:expires>2027-01-02T17:59:00+00:00</cap:expires>
+    <cap:effective>2027-01-02T06:00:00+00:00</cap:effective>
+    <cap:onset>2027-01-02T06:00:00+00:00</cap:onset>
+    <cap:certainty>Likely</cap:certainty>
+    <cap:severity>Moderate</cap:severity>
+    <cap:urgency>Future</cap:urgency>
+    <cap:scope>Public</cap:scope>
+    <cap:message_type>Update</cap:message_type>
+    <cap:status>Actual</cap:status>
+    <cap:identifier>2.49.0.0.380.3.IT.261231115953.050</cap:identifier>
+    <link type="application/cap+xml" href="https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/f7b48cae-8b2e-4ec9-bd01-791d7ce2cf32"/>
+    <link title="Italy" rel="related" href="https://meteoalarm.org?region=IT" hreflang="en"/>
+    <author>
+      <name>meteoalarm.org</name>
+      <uri>https://meteoalarm.org</uri>
+    </author>
+    <published>2026-12-31T10:59:53Z</published>
+    <id>https://feeds.meteoalarm.org/api/v1/warnings/feeds-italy/f7b48cae-8b2e-4ec9-bd01-791d7ce2cf32?index_info=0&amp;index_area=0&amp;index_geocode=0</id>
+    <title>Yellow Snow-ice Warning issued for Italy - Valle d'Aosta</title>
     <updated>2026-12-31T10:59:53Z</updated>
   </entry>
 </feed>
